@@ -1,4 +1,4 @@
-# Playbook SDD (Version Informal y Relajada)
+# Playbook SDD
 
 ## Spec-Driven Development: Plan → Build → Validate para el Prototipo
 
