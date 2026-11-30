@@ -1,4 +1,4 @@
-# AGENTS.md - Guia para Asistentes de IA (Informal)
+# AGENTS.md - Guia para Asistentes de IA
 
 Instrucciones para cuando la IA trabaja en este repositorio del prototipo de triciclos UNTDF.
 
